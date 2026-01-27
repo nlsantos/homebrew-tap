@@ -3,7 +3,7 @@ cask "brig" do
   name "brig"
   desc "the lightweight, native Go CLI for devcontainers"
   homepage ""
-  version "0.0.10-alpha"
+  version "0.0.12-alpha"
 
   livecheck do
     skip "Auto-generated on release."
@@ -15,12 +15,12 @@ cask "brig" do
     on_intel do
       url "https://github.com/nlsantos/brig/releases/download/v#{version}/brig_#{version}_darwin_amd64.tar.xz",
         verified: "github.com/nlsantos/brig"
-      sha256 "56718bdfcce5c15fa7d9e0616afb3a2b5cf7080cf718993fa4c0c1d304858d64"
+      sha256 "5e9f75ea40a94136a9abe9862b87bfd9b2ec9c70e2077611d0f9ec388edb609d"
     end
     on_arm do
       url "https://github.com/nlsantos/brig/releases/download/v#{version}/brig_#{version}_darwin_arm64.tar.xz",
         verified: "github.com/nlsantos/brig"
-      sha256 "230b7356643adb637d5329970dcef95ee2813223caf404f0e7637f106c7bdff3"
+      sha256 "0f4edf5d1ced988cc3b30704e6a2296fa8d34211836919638534aab4d6de9cf9"
     end
   end
 
@@ -28,12 +28,12 @@ cask "brig" do
     on_intel do
       url "https://github.com/nlsantos/brig/releases/download/v#{version}/brig_#{version}_linux_amd64.tar.xz",
         verified: "github.com/nlsantos/brig"
-      sha256 "1a26e42766b018c66001a4283d1e205ab52757136df4d89d1be9ba1887c4239c"
+      sha256 "c2093b75364db7a089b379b31cc71c17c87d92bb37296705139fc2313c59ab90"
     end
     on_arm do
       url "https://github.com/nlsantos/brig/releases/download/v#{version}/brig_#{version}_linux_arm64.tar.xz",
         verified: "github.com/nlsantos/brig"
-      sha256 "f0f82c41de867f9af1d200269f983f857b841ad65c809fae094add27f1a83a3c"
+      sha256 "ca80c0c4957a59b9d2d7b7d8439b3230ad6df573953dd9119bffb90dbfddf263"
     end
   end
 
